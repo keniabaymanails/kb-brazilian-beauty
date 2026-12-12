@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KB Brazilian Beauty | Nail Salon in Coconut Creek, FL</title>
+<meta name="description" content="Brazilian manicures, pedicures, Gel-X and hard gel in Coconut Creek, near Boca Raton and Parkland. Call (561) 759-9362 to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2a1020;        /* acai plum, text */
+  --shell:#fbefe9;      /* page background */
+  --paper:#fffaf7;      /* raised surfaces */
+  --berry:#c42a63;      /* brand raspberry */
+  --berry-deep:#9d1c4c;
+  --pistachio:#cfe5b4;  /* small second accent */
+  --line:#e9d3cb;
+  --muted:#6e5560;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Figtree","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:1.0625rem;line-height:1.55;color:var(--ink);background:var(--shell);-webkit-font-smoothing:antialiased;padding-bottom:84px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+/* header */
+header{padding:1rem 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:-.01em;text-decoration:none}
+.brand span{color:var(--berry)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 1rem var(--body);text-decoration:none;border-radius:999px;padding:.85rem 1.4rem;border:2px solid var(--ink);transition:background .15s,color .15s,transform .15s}
+.btn-call{background:var(--berry);border-color:var(--berry);color:#fff}
+.btn-call:hover{background:var(--berry-deep);border-color:var(--berry-deep)}
+.btn-ghost{background:transparent}
+.btn-ghost:hover{background:var(--ink);color:var(--shell)}
+
+/* hero */
+.hero{padding:clamp(1.5rem,5vw,4rem) 0 clamp(2.5rem,6vw,5rem)}
+.hero .wrap{display:grid;gap:2.5rem;grid-template-columns:1fr}
+.status{display:inline-flex;align-items:center;gap:.55rem;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;font-weight:500;font-size:.95rem}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:#9a8a90}
+.status.open .dot{background:#2f9e5b;box-shadow:0 0 0 4px rgba(47,158,91,.18)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1;letter-spacing:-.03em;margin:1.2rem 0 1rem;max-width:14ch}
+.lede{max-width:46ch;color:var(--muted);font-size:1.15rem}
+.phone-big{display:block;font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,9vw,4.2rem);letter-spacing:-.03em;line-height:1;margin:2rem 0 1rem;text-decoration:none;color:var(--berry)}
+.phone-big:hover{color:var(--berry-deep)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.proof{margin-top:1.5rem;font-weight:500}
+.proof b{font-family:var(--display);font-size:1.3rem}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:42% 42% 1.5rem 1.5rem / 30% 30% 1.5rem 1.5rem;overflow:hidden;background:
+  radial-gradient(circle at 30% 20%,#f6b9cf 0,transparent 55%),
+  radial-gradient(circle at 80% 80%,var(--pistachio) 0,transparent 50%),#f3d6d0}
+.portrait img,.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(min-width:860px){
+  .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center}
+}
+
+/* sections */
+section{padding:clamp(2.5rem,6vw,5rem) 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.8rem);letter-spacing:-.025em;line-height:1.05;margin-bottom:1rem;max-width:20ch}
+.band{background:var(--paper);border-block:1px solid var(--line)}
+.about{display:grid;gap:2rem}
+.points{display:grid;gap:1rem;list-style:none;padding:0}
+.points li{padding-left:1.4rem;position:relative}
+.points li::before{content:"";position:absolute;left:0;top:.62rem;width:.6rem;height:.6rem;border-radius:50%;background:var(--berry)}
+.points strong{display:block;font-family:var(--display);font-size:1.15rem}
+@media(min-width:860px){.about{grid-template-columns:1fr 1fr;gap:4rem}}
+
+.fav-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:1.5rem}
+.fav{background:var(--paper);border:1px solid var(--line);border-radius:1.25rem;padding:1.4rem;display:flex;flex-direction:column;gap:.4rem}
+.fav .price{font-family:var(--display);font-weight:800;font-size:2.2rem;color:var(--berry);letter-spacing:-.02em}
+.fav h3{font-family:var(--display);font-size:1.15rem}
+.fav p{color:var(--muted);font-size:.98rem}
+
+/* gallery */
+.gallery{display:grid;gap:.75rem;grid-template-columns:repeat(2,1fr);margin-top:1.5rem}
+.tile{position:relative;aspect-ratio:1;border-radius:1rem;overflow:hidden;background:linear-gradient(135deg,#f3d6d0,#f6b9cf)}
+.tile:nth-child(3n){background:linear-gradient(135deg,var(--pistachio),#f3d6d0)}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(3,1fr)}}
+.ig{margin-top:1.5rem}
+
+/* menu */
+.menu details{border-top:1px solid var(--line)}
+.menu details:last-of-type{border-bottom:1px solid var(--line)}
+.menu summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem 0;font-family:var(--display);font-weight:600;font-size:1.3rem}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary small{font:500 .95rem var(--body);color:var(--muted)}
+.menu summary::after{content:"+";font-size:1.6rem;line-height:1;color:var(--berry);margin-left:auto;padding-left:1rem}
+.menu details[open] summary::after{content:"\2212"}
+.menu ul{list-style:none;padding:0 0 1.2rem}
+.menu li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px dashed var(--line)}
+.menu li:last-child{border-bottom:0}
+.menu li span:last-child{font-weight:600;white-space:nowrap}
+.note{color:var(--muted);margin-top:1rem;font-size:.98rem}
+
+/* visit */
+.visit{display:grid;gap:2rem}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today{font-weight:600;color:var(--berry)}
+address{font-style:normal;margin-bottom:1rem}
+@media(min-width:860px){.visit{grid-template-columns:1fr 1fr;gap:4rem}}
+
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+
+/* sticky call bar (phones) */
+.callbar{position:fixed;inset:auto 0 0 0;z-index:10;display:flex;gap:.6rem;padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom));background:var(--ink)}
+.callbar a{flex:1;text-align:center;padding:.95rem;border-radius:999px;font-weight:600;text-decoration:none}
+.callbar .c{background:var(--berry);color:#fff}
+.callbar .t{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);flex:.6}
+@media(min-width:860px){.callbar{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">KB <span>Brazilian</span> Beauty</a>
+    <a class="btn btn-call" href="tel:+15617599362" data-call>Call now</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="status" id="status" role="status"><span class="dot"></span><span id="status-text">Coconut Creek, FL</span></p>
+      <h1>Brazilian nail care that lasts for weeks.</h1>
+      <p class="lede">Kenia cares for your cuticles, protects your natural nails and sees one client at a time. Coconut Creek, minutes from West Boca and Parkland.</p>
+      <a class="phone-big" href="tel:+15617599362" data-call aria-label="Call KB Brazilian Beauty at 561 759 9362">(561) 759-9362</a>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+15617599362" data-call>Call to book</a>
+        <a class="btn btn-ghost" href="sms:+15617599362">Text us</a>
+        <a class="btn btn-ghost" href="https://kenia-bayma-nails.square.site" rel="noopener">Book online</a>
+      </div>
+      <p class="proof"><b>4.7</b> on Google from 53 reviews. Atendemos em português.</p>
+    </div>
+    <div class="portrait" aria-hidden="false">
+      <img src="hero.jpg" alt="Red almond nails with a hand-painted detail" onerror="this.remove()">
+    </div>
+  </div>
+</div>
+
+<section class="band" id="kenia">
+  <div class="wrap about">
+    <div>
+      <h2>Meet Kenia</h2>
+      <p>Kenia is a licensed and certified nail technician and the founder of KB Brazilian Beauty. Her work follows the Brazilian approach to manicures: careful cuticle work, a protected natural nail and a finish that stays put.</p>
+    </div>
+    <ul class="points">
+      <li><strong>Brazilian cuticle care</strong>Clean, precise and gentle on your skin.</li>
+      <li><strong>Licensed and certified</strong>Over 5 years serving Boca Raton and Coconut Creek.</li>
+      <li><strong>Every tool sterilized</strong>Your tools are sterilized before your appointment.</li>
+      <li><strong>One client at a time</strong>You get her full attention, start to finish.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="favorites">
+  <div class="wrap">
+    <h2>Most booked</h2>
+    <div class="fav-grid">
+      <div class="fav"><span class="price">$75</span><h3>Gel manicure + classic pedicure</h3><p>Our most popular pairing.</p></div>
+      <div class="fav"><span class="price">$85</span><h3>Gel manicure + gel pedicure</h3><p>Long-lasting shine on hands and feet.</p></div>
+      <div class="fav"><span class="price">$90</span><h3>Gel-X full set</h3><p>Soft, natural-looking extensions.</p></div>
+      <div class="fav"><span class="price">$95</span><h3>Hard gel full set</h3><p>Builder gel for strength and shape.</p></div>
+    </div>
+    <div class="actions" style="margin-top:1.5rem">
+      <a class="btn btn-call" href="tel:+15617599362" data-call>Call to book</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <div class="gallery">
+      <div class="tile"><img src="work-1.jpg" alt="Nail set by Kenia" loading="lazy" onerror="this.remove()"></div>
+      <div class="tile"><img src="work-2.jpg" alt="Nail set by Kenia" loading="lazy" onerror="this.remove()"></div>
+      <div class="tile"><img src="work-3.jpg" alt="Nail set by Kenia" loading="lazy" onerror="this.remove()"></div>
+      <div class="tile"><img src="work-4.jpg" alt="Nail set by Kenia" loading="lazy" onerror="this.remove()"></div>
+      <div class="tile"><img src="work-5.jpg" alt="Nail set by Kenia" loading="lazy" onerror="this.remove()"></div>
+      <div class="tile"><img src="work-6.jpg" alt="Nail set by Kenia" loading="lazy" onerror="this.remove()"></div>
+    </div>
+    <p class="ig"><a href="https://instagram.com/kbbrazilianbeauty" rel="noopener">More on Instagram @kbbrazilianbeauty</a></p>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2>Services and prices</h2>
+    <details open><summary>Manicures <small>from $40</small></summary><ul>
+      <li><span>Classic manicure</span><span>$40</span></li>
+      <li><span>Classic French</span><span>$42</span></li>
+      <li><span>Gel manicure</span><span>$45</span></li>
+      <li><span>Dazzle Dry</span><span>$45</span></li>
+      <li><span>Gel French</span><span>$52</span></li>
+      <li><span>HEMA-free gel</span><span>$55</span></li></ul></details>
+    <details><summary>Pedicures <small>from $45</small></summary><ul>
+      <li><span>Classic pedicure</span><span>$45</span></li>
+      <li><span>Gel pedicure</span><span>$50</span></li>
+      <li><span>Classic French</span><span>$52</span></li>
+      <li><span>Gel French</span><span>$57</span></li></ul></details>
+    <details><summary>Mani + pedi <small>from $65</small></summary><ul>
+      <li><span>Classic mani + classic pedi</span><span>$65</span></li>
+      <li><span>Gel mani + classic pedi</span><span>$75</span></li>
+      <li><span>Dip mani + classic pedi</span><span>$80</span></li>
+      <li><span>Gel mani + gel pedi</span><span>$85</span></li>
+      <li><span>DipGel mani + classic pedi</span><span>$85</span></li>
+      <li><span>Dip mani + gel pedi</span><span>$90</span></li>
+      <li><span>Hard gel mani + classic pedi</span><span>$95</span></li>
+      <li><span>Hard gel mani + gel pedi</span><span>$105</span></li></ul></details>
+    <details><summary>Strengthening <small>from $50</small></summary><ul>
+      <li><span>Dip powder</span><span>$50</span></li>
+      <li><span>Blindagem</span><span>$55</span></li>
+      <li><span>DipGel</span><span>$55</span></li></ul></details>
+    <details><summary>Extensions <small>from $65</small></summary><ul>
+      <li><span>Dip powder full set</span><span>$65</span></li>
+      <li><span>Gel-X full set</span><span>$90</span></li>
+      <li><span>Hard gel / builder gel full set</span><span>$95</span></li>
+      <li><span>Gel-X refill</span><span>$75</span></li></ul></details>
+    <details><summary>Add-ons and nail art <small>from $5</small></summary><ul>
+      <li><span>Nail shaping</span><span>$5</span></li>
+      <li><span>French tip</span><span>$7</span></li>
+      <li><span>Magnetic cat-eye</span><span>$12</span></li>
+      <li><span>Nail art</span><span>$15</span></li>
+      <li><span>Tip extension</span><span>$35</span></li></ul></details>
+    <details><summary>Touch-ups and removal <small>from $15</small></summary><ul>
+      <li><span>Nail replacement</span><span>$15</span></li>
+      <li><span>Gel nail replacement</span><span>$15</span></li>
+      <li><span>Gel soak-off</span><span>$25</span></li>
+      <li><span>Nail removal</span><span>$30</span></li>
+      <li><span>Polish change (hands or toes)</span><span>$35</span></li>
+      <li><span>Dip powder removal</span><span>$35</span></li>
+      <li><span>Hard gel soak-off</span><span>$35</span></li></ul></details>
+    <details><summary>Waxing <small>from $29</small></summary><ul>
+      <li><span>Upper lip</span><span>$29</span></li>
+      <li><span>Eyebrows</span><span>$30</span></li>
+      <li><span>Underarms</span><span>$39</span></li>
+      <li><span>Half leg</span><span>$59</span></li>
+      <li><span>Brazilian</span><span>$100</span></li></ul></details>
+    <p class="note">Prices may change. Call or text to confirm before you come in.</p>
+  </div>
+</section>
+
+<section class="band" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Visit the studio</h2>
+      <address>KB Brazilian Beauty<br>7660 N State Road 7, Suite 3<br>Coconut Creek, FL 33073</address>
+      <p class="note" style="margin:0 0 1.2rem">Near Parkland and West Boca Raton.</p>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+15617599362" data-call>Call (561) 759-9362</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=7660+N+State+Road+7+Suite+3+Coconut+Creek+FL+33073" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <table class="hours" id="hours" aria-label="Opening hours">
+      <tr data-d="1"><td>Monday</td><td>11 AM to 7 PM</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>10 AM to 7 PM</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>11 AM to 7:15 PM</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>10 AM to 7 PM</td></tr>
+      <tr data-d="5"><td>Friday</td><td>11 AM to 7 PM</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>10:30 AM to 4 PM</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+    </table>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">KB Brazilian Beauty, 7660 N State Road 7, Suite 3, Coconut Creek, FL 33073. (561) 759-9362. keniabaymanails@gmail.com</div>
+</footer>
+
+<div class="callbar">
+  <a class="c" href="tel:+15617599362" data-call>Call now</a>
+  <a class="t" href="sms:+15617599362">Text</a>
+</div>
+
+<script>
+(function(){
+  // Hours in minutes from midnight, Eastern time. Index = day (0 Sun).
+  var H={0:null,1:[660,1140],2:[600,1140],3:[660,1155],4:[600,1140],5:[660,1140],6:[630,960]};
+  var now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/New_York"}));
+  var d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+  function fmt(x){var h=Math.floor(x/60),mm=x%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+String(mm).padStart(2,"0"):"")+" "+ap}
+  var el=document.getElementById("status"),tx=document.getElementById("status-text"),h=H[d];
+  var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.className="today";
+  if(h&&m>=h[0]&&m<h[1]){el.classList.add("open");tx.textContent="Open now until "+fmt(h[1])}
+  else if(h&&m<h[0]){tx.textContent="Opens today at "+fmt(h[0])}
+  else{
+    for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n]){tx.textContent="Closed now. Opens "+(i===1?"tomorrow":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][n])+" at "+fmt(H[n][0]);break}}
+  }
+})();
+</script>
+</body>
+</html>
