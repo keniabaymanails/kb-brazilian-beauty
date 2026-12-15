@@ -117,6 +117,13 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
 @media(min-width:860px){.callbar{display:none}body{padding-bottom:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-10854890457"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-10854890457');
+</script>
 </head>
 <body>
 
@@ -300,6 +307,18 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
   else{
     for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n]){tx.textContent="Closed now. Opens "+(i===1?"tomorrow":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][n])+" at "+fmt(H[n][0]);break}}
   }
+})();
+</script>
+<script>
+(function(){
+  var PHONE='AW-10854890457/XyYmCMaw2swdENn3gbgo', WA='AW-10854890457/LRKrCMmw2swdENn3gbgo';
+  function track(label){ try{ if(window.gtag){ gtag('event','conversion',{'send_to':label}); } }catch(e){} }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]'); if(!a) return;
+    var h=a.getAttribute('href')||'';
+    if(h.indexOf('tel:')===0) track(PHONE);
+    else if(h.indexOf('https://wa.me/')===0) track(WA);
+  },true);
 })();
 </script>
 </body>
